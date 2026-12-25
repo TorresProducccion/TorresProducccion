@@ -16,6 +16,5 @@ Soy Alexander Torres Hernández, desarrollador de software en Costa Rica. Tengo 
 
 ## Contacto
 
-- Correo: torresproduccion1798@gmail.com
+- Correo: alexander9824@gmail.com
 - LinkedIn: [alexander-torres-hernandez](https://www.linkedin.com/in/alexander-torres-hernandez/)
-- GitHub personal: [alexkun90](https://github.com/alexkun90)
